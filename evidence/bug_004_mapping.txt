@@ -1,0 +1,1 @@
+During mapping, user mapped linkedin_url->last_name and email->first_name; system allowed Next and started processing.

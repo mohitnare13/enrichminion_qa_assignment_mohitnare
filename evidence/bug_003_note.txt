@@ -1,0 +1,1 @@
+User entered 14-digit phone number while country India selected; form accepted and moved forward. Should validate 10 digits.

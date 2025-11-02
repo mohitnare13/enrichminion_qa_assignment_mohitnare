@@ -1,0 +1,8 @@
+
+Initial session
+isMaintenanceMode 0
+state null
+[DOM] Found 2 elements with non-unique id #auth-sign-in
+[DOM] Found 3 elements with non-unique id #email
+[DOM] Found 3 elements with non-unique id #password
+POST https://xcyaxtcjarezzxcxklnu.supabase.co/auth/v1/signup?redirect_to=... 400 (Bad Request)

@@ -1,0 +1,2 @@
+POST /auth/v1/signup -> 400 Bad Request
+Request payload likely missing required fields or invalid.

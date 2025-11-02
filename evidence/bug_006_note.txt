@@ -1,0 +1,1 @@
+Login returned 'Invalid login credentials' for unregistered email; suggests change to 'Please register first.'

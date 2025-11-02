@@ -1,0 +1,1 @@
+Upload history showed 0 rows even after processing started. UI did not reflect rows enriched.
